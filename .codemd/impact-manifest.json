@@ -1,0 +1,419 @@
+{
+  "base_sha": "07fb1b35efe641e95efdd75729992f14d7abbd8a",
+  "change_source": "compare",
+  "changed_component_count": 11,
+  "changed_components": [
+    ".agents",
+    ".github",
+    "apps",
+    "contributing",
+    "docs",
+    "extensions",
+    "packages",
+    "scripts",
+    "src",
+    "test",
+    "ui"
+  ],
+  "changed_file_count": 146,
+  "changed_function_count": 22,
+  "changed_functions": [
+    "agent-run-dispatch.persistTerminalDedupe",
+    "attempt-steering.sendBatch",
+    "background.connectRelay",
+    "chat-details-process-row.description",
+    "chat-details-processes.ChatDetailsProcesses",
+    "cli.registerWikiCli",
+    "doctor-session-transcripts.settlePlugins",
+    "harness-attempt.findAgyGenerationFailure",
+    "harness-attempt.readGenerationFailure",
+    "harness-attempt.takeBackendError",
+    "harness-attempt.visibleText",
+    "linux-exec-cgroup.readSessionMemory",
+    "monitor-posts.createMattermostPostHandler",
+    "preflight-stall.expire",
+    "remote-fs-bridge.RemoteShellSandboxFsBridge",
+    "run-attempt-context.prepareCodexAttemptContext",
+    "run-attempt-prompt-continuity.list",
+    "run-attempt-prompt.prepareCodexAttemptPrompt",
+    "run-attempt-start.startCodexAttemptRuntime",
+    "run-embedded-attempt.runEmbeddedAgentAttempt",
+    "service-audit-systemd.auditSystemdUnit",
+    "tab-access.requireInputReceipt"
+  ],
+  "deploy_targets": [],
+  "head_sha": "f01242411c356f6042695c29fb156b7e9056d42b",
+  "impacted_test_count": 20,
+  "impacted_tests": [
+    "apps/linux/tests/test_packaged_runtime_smoke.py",
+    "extensions/acpx/src/harness-attempt.agent-end.test.ts",
+    "extensions/browser/chrome-extension/background.input-receipt.test.ts",
+    "extensions/browser/chrome-extension/modules/extension-origin-barrier.test.ts",
+    "extensions/browser/chrome-extension/modules/relay-command-handler.test.ts",
+    "extensions/browser/chrome-extension/modules/tab-access.test.ts",
+    "extensions/browser/src/browser/extension-relay/relay-bootstrap.integration.test.ts",
+    "extensions/codex/src/app-server/attempt-steering.test.ts",
+    "extensions/codex/src/app-server/run-attempt.durable-context.test.ts",
+    "extensions/codex/src/app-server/run-attempt.history-seed.test.ts",
+    "extensions/codex/src/app-server/run-attempt.plugin-steering.test.ts",
+    "extensions/codex/src/app-server/sandbox-exec-server.fs-bridge-composition.test.ts",
+    "extensions/discord/src/config-schema.test.ts",
+    "extensions/irc/src/monitor.test.ts",
+    "extensions/memory-core/src/memory/manager-reindex-resume.test.ts",
+    "extensions/memory-wiki/src/cli.shared-refusal.test.ts",
+    "extensions/minimax/src/minimax-web-search-provider.test.ts",
+    "extensions/telegram/src/bot-message-dispatch.preview.telegram-http.test.ts",
+    "packages/ai/src/providers/openai-responses-terminal-usage.test.ts",
+    "src/agents/agent-command.compaction-rotation.test.ts"
+  ],
+  "lists_truncated": false,
+  "reason": "Some changed source files have no confirmed impacted test.",
+  "requires_full_suite": true,
+  "schema_version": 1,
+  "test_selection": [
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "apps/linux/tests/test_packaged_runtime_smoke.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "apps/linux/tests/test_packaged_runtime_smoke.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/acpx/src/harness-attempt.agent-end.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/acpx/src/harness-attempt.agent-end.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/browser/chrome-extension/background.input-receipt.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/browser/chrome-extension/background.input-receipt.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/browser/chrome-extension/modules/extension-origin-barrier.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/browser/chrome-extension/modules/extension-origin-barrier.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/browser/chrome-extension/modules/relay-command-handler.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/browser/chrome-extension/modules/relay-command-handler.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/browser/chrome-extension/modules/tab-access.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/browser/chrome-extension/modules/tab-access.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/browser/src/browser/extension-relay/relay-bootstrap.integration.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/browser/src/browser/extension-relay/relay-bootstrap.integration.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/codex/src/app-server/attempt-steering.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/codex/src/app-server/attempt-steering.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/codex/src/app-server/run-attempt.durable-context.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/codex/src/app-server/run-attempt.durable-context.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/codex/src/app-server/run-attempt.history-seed.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/codex/src/app-server/run-attempt.history-seed.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/codex/src/app-server/run-attempt.plugin-steering.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/codex/src/app-server/run-attempt.plugin-steering.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/codex/src/app-server/sandbox-exec-server.fs-bridge-composition.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/codex/src/app-server/sandbox-exec-server.fs-bridge-composition.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/discord/src/config-schema.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/discord/src/config-schema.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/irc/src/monitor.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/irc/src/monitor.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/memory-core/src/memory/manager-reindex-resume.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/memory-core/src/memory/manager-reindex-resume.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/memory-wiki/src/cli.shared-refusal.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/memory-wiki/src/cli.shared-refusal.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/minimax/src/minimax-web-search-provider.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/minimax/src/minimax-web-search-provider.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "extensions/telegram/src/bot-message-dispatch.preview.telegram-http.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "extensions/telegram/src/bot-message-dispatch.preview.telegram-http.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/ai/src/providers/openai-responses-terminal-usage.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/ai/src/providers/openai-responses-terminal-usage.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/agents/agent-command.compaction-rotation.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "src/agents/agent-command.compaction-rotation.test.ts"
+    }
+  ],
+  "unresolved_file_count": 101,
+  "unresolved_files": [
+    "extensions/acpx/src/harness-attempt.ts",
+    "extensions/browser/chrome-extension/background.js",
+    "extensions/browser/chrome-extension/modules/relay-command-handler.d.ts",
+    "extensions/browser/chrome-extension/modules/relay-command-handler.js",
+    "extensions/browser/chrome-extension/modules/tab-access.d.ts",
+    "extensions/browser/chrome-extension/modules/tab-access.js",
+    "extensions/codex/src/app-server/attempt-steering.ts",
+    "extensions/codex/src/app-server/context-engine-history.ts",
+    "extensions/codex/src/app-server/run-attempt-context.ts",
+    "extensions/codex/src/app-server/run-attempt-prompt-continuity.ts",
+    "extensions/codex/src/app-server/run-attempt-prompt.ts",
+    "extensions/codex/src/app-server/run-attempt-start.ts",
+    "extensions/codex/src/app-server/thread-lifecycle-types.ts",
+    "extensions/codex/src/app-server/turn-params.ts",
+    "extensions/mattermost/src/mattermost/monitor-onchar.ts",
+    "extensions/mattermost/src/mattermost/monitor-posts.ts",
+    "extensions/mattermost/src/mattermost/monitor.ingress-debounce.test-support.ts",
+    "extensions/mattermost/src/mattermost/monitor.ts",
+    "extensions/memory-wiki/src/cli.ts",
+    "extensions/memory-wiki/src/query-memory-provider.ts",
+    "extensions/memory-wiki/src/query-shared-memory.ts",
+    "extensions/minimax/src/minimax-web-search-provider.runtime.ts",
+    "extensions/telegram/src/bot-message-dispatch-draft.ts",
+    "extensions/telegram/src/bot-message-dispatch-progress.ts",
+    "packages/ai/src/providers/openai-responses-terminal-usage.ts",
+    "packages/media-core/src/attachment-classify.ts",
+    "scripts/e2e/lib/update-first-hop-package-fixtures.mjs",
+    "scripts/perf/agent-validation-capture-measure.mjs",
+    "scripts/perf/session-cycle-sampler.mjs",
+    "scripts/perf/usage-refresh-owner-measure.mjs",
+    "scripts/plugin-clawhub-recovery.mjs",
+    "scripts/prepare-protocol-validators.mjs",
+    "scripts/prepublish-plugin-registry-artifact.mjs",
+    "src/agents/cli-runner/cli-run-settlement.test.ts",
+    "src/agents/cli-runner/cli-run-settlement.ts",
+    "src/agents/command/attempt-execution.cli.test.ts",
+    "src/agents/command/post-run.ts",
+    "src/agents/command/run-embedded-attempt.ts",
+    "src/agents/embedded-agent-runner/result.types.ts",
+    "src/agents/pty-keys.test.ts",
+    "src/agents/pty-keys.ts",
+    "src/agents/run-termination.ts",
+    "src/agents/sandbox/fs-bridge-stat-parse.ts",
+    "src/agents/sandbox/remote-fs-bridge.test.ts",
+    "src/agents/sandbox/remote-fs-bridge.ts",
+    "src/agents/session-maintenance/run.test.ts",
+    "src/agents/session-maintenance/run.ts",
+    "src/auto-reply/reply/agent-runner-memory.test.ts",
+    "src/auto-reply/reply/agent-runner-memory.types.ts",
+    "src/auto-reply/reply/preflight-stall.test.ts",
+    "src/auto-reply/reply/preflight-stall.ts",
+    "src/cli/gateway-cli/run.option-collisions.test.ts",
+    "src/commands/doctor-session-transcripts.sqlite.test.ts",
+    "src/commands/doctor-session-transcripts.ts",
+    "src/config/sessions/session-cold-storage.chunks.test.ts",
+    "src/daemon/service-audit-systemd.ts",
+    "src/daemon/service-audit.test.ts",
+    "src/entry.wiki-json.test.ts",
+    "src/gateway/agent-turn/agent-run-dispatch-outcome.ts",
+    "src/gateway/agent-turn/agent-run-dispatch.ts",
+    "src/gateway/server-methods/agent.sessions-and-models.test-utils.ts",
+    "src/gateway/server-methods/cron-input-validation.ts",
+    "src/gateway/server-methods/cron.gateway-policy.integration.test.ts",
+    "src/gateway/server-methods/cron.ts",
+    "src/gateway/server-methods/model-provider-capabilities.test.ts",
+    "src/gateway/server-startup-schema-refusal.test.ts",
+    "src/gateway/session-row-projection.accepted-facts.test.ts",
+    "src/gateway/session-row-projection.test.ts",
+    "src/infra/sqlite-user-version.test.ts",
+    "src/infra/sqlite-user-version.ts",
+    "src/infra/state-migrations.plugin-doctor.test.ts",
+    "src/infra/state-migrations.plugin-doctor.ts",
+    "src/logging/diagnostic-cpu-profile.test.ts",
+    "src/media/input-files.fetch-guard.test.ts",
+    "src/plugins/provider-login-options.ts",
+    "src/plugins/update-attempt.ts",
+    "src/plugins/update-installed.ts",
+    "src/plugins/update-source.ts",
+    "src/plugins/update.test.ts",
+    "src/process/linux-exec-cgroup-startup.ts",
+    "src/process/linux-exec-cgroup.test.ts",
+    "src/process/linux-exec-cgroup.ts",
+    "src/state/openclaw-database-preflight.messages.ts",
+    "src/state/openclaw-state-db-contract.ts",
+    "test/e2e/qa-lab/runtime/quota-reset.test-support.ts",
+    "test/fixtures/acp/owner-agent.mjs",
+    "test/scripts/crabbox-wrapper.test.ts",
+    "test/scripts/full-release-publication-admission.test.ts",
+    "test/scripts/install-cli.test.ts",
+    "test/scripts/package-acceptance-workflow.test.ts",
+    "test/scripts/plugin-clawhub-recovery.test.ts",
+    "test/scripts/prepublish-plugin-registry-artifact.test.ts",
+    "test/scripts/release-no-push-workflow.test.ts",
+    "test/scripts/update-first-hop-package-fixtures.test.ts",
+    "test/scripts/upgrade-survivor-config-recipe.test.ts",
+    "ui/src/e2e/chat-retry-failure.e2e.test.ts",
+    "ui/src/e2e/settings-deep-link.e2e.test.ts",
+    "ui/src/e2e/usage-sessions-owner-attribution.e2e.test.ts",
+    "ui/src/pages/chat/components/chat-details-process-row.tsx",
+    "ui/src/pages/chat/components/chat-details-processes.tsx",
+    "ui/src/pages/plugins/overview.tsx"
+  ]
+}
